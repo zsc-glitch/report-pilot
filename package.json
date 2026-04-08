@@ -1,0 +1,40 @@
+{
+  "name": "@zsc-glitch/report-pilot",
+  "version": "0.2.1",
+  "description": "AI投研报告生成器 - 输入股票代码，5分钟出结构化研报",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "investment",
+    "research",
+    "china",
+    "astock"
+  ],
+  "author": "zsc-glitch",
+  "license": "MIT",
+  "openclaw": {
+    "extensions": [
+      "./dist/plugin.bundle.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.15",
+    "esbuild": "^0.27.5",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.49",
+    "openclaw": "file:/app"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
