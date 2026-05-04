@@ -1,0 +1,41 @@
+{
+  "id": "report-pilot",
+  "name": "Report Pilot",
+  "description": "AI投研报告生成器 - 输入股票代码，5分钟出结构化研报",
+  "version": "0.2.0",
+  "author": "zsc-glitch",
+  "homepage": "https://github.com/zsc-glitch/report-pilot",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "provider": {
+        "type": "string",
+        "description": "AI 提供商：deepseek 或 bailian"
+      },
+      "deepseekApiKey": {
+        "type": "string",
+        "description": "DeepSeek API Key"
+      },
+      "bailianApiKey": {
+        "type": "string",
+        "description": "阿里百炼 API Key"
+      },
+      "bailianBaseUrl": {
+        "type": "string",
+        "description": "百炼 API 地址",
+        "default": "https://coding.dashscope.aliyuncs.com/v1"
+      },
+      "defaultModel": {
+        "type": "string",
+        "description": "AI 模型",
+        "default": "qwen3.5-plus"
+      },
+      "reportLength": {
+        "type": "string",
+        "description": "报告长度：short | medium | long",
+        "default": "medium"
+      }
+    },
+    "additionalProperties": false
+  }
+}
